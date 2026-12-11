@@ -3,10 +3,12 @@
   padding: 10px;
   border-radius: 10px;
 }
-
+.country-visited {
+  background-color: #f306b0;
+  color: black;
+}
 .big-small {
   font-weight: 600;
-  color: gray;
 }
 
 .btn {
